@@ -37,7 +37,7 @@ Almost everything here is open source. Take it apart.
 | **Neon** | [git-cityscape](https://github.com/synthalorian/git-cityscape), your Git history as a 3D synthwave city · [Omarchy synthwave themes](https://github.com/synthalorian/omarchy-synthwave-themes), three of them |
 | **Bad ideas, finished** | [JUMP](https://github.com/synthalorian/esolang), a language that moves like a chess knight · [Gaslighting Compiler](https://github.com/synthalorian/gaslighting-compiler), which compiles nothing and judges you for it |
 
-The games, forensics tools, desktop themes and Skyrim mods live with my studio, **[Blackshield Company](https://github.com/Blackshield-Company)**.
+The games, forensics tools and desktop themes live with my studio, **[Blackshield Company](https://github.com/Blackshield-Company)**. My [Skyrim mods](https://synthalorian.com/mods/) have their own page.
 
 ## Work with me
 
