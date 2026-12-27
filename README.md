@@ -1,33 +1,44 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Synthwave warship over a neon grid, with the synthalorian helm" width="100%">
+  <a href="https://synthalorian.com"><img src="assets/banner.gif" alt="Pixel art: synth, in a futuristic Templar helm, black gloss armor with a neon palm on the chest and a long cape, plays a keytar in front of a neon sunset. The sea behind is made of sound waves. This is the wave." width="100%"></a>
 </p>
 
-<h1 align="center">
-  <img src="assets/helm-cycle.gif" alt="" width="64" height="64" align="absmiddle">
-  synthalorian
-</h1>
+<p align="center">
+  <a href="https://synthalorian.com"><b>synthalorian.com</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Blackshield-Company">Blackshield Company</a> &nbsp;·&nbsp;
+  <a href="https://x.com/thesynthalorian">X</a> &nbsp;·&nbsp;
+  <a href="https://www.nexusmods.com/profile/synthalorian">Nexus Mods</a> &nbsp;·&nbsp;
+  <a href="https://ko-fi.com/synthalorian">Ko-fi</a> &nbsp;·&nbsp;
+  <a href="mailto:synth@synthalorian.com">Email</a>
+</p>
 
-<p align="center"><b><i>This is the wave.</i></b></p>
+I'm **synth**, a software engineer in Florida. I build synthesizers, game engines and AI coding agents that run on your own machine, mostly in Rust, C++, Odin and Dart. I play guitar on a praise team, and I make Skyrim mods when I need a break from systems code.
 
-I'm synth. I build game engines, synths and local-first developer tools, mostly in Rust, C++, Odin and Dart. Almost all of it is open source. I live in Florida, play guitar on a praise team, and make Skyrim mods when I need a break from systems code.
+Almost everything here is open source. Take it apart.
 
-I'm open to collaborators, contract work and full-time roles in game tech, audio software, AI developer tooling and security.
+## <img src="assets/helm.gif" alt="" width="40" height="40" align="absmiddle"> Headliners
 
-## <img src="assets/helm-wave-sm.gif" alt="" width="32" height="32" align="absmiddle"> Start here
+**[Open Synth](https://github.com/synthalorian/open-synth)** is a free software synthesizer in C++20. It runs standalone or as a VST3, CLAP or AU plugin, with wavetable, FM and physical modeling, 16 parts at once and a four-slot effects chain. Plug in and play, no menu diving.
 
-| Project | What it is |
-| --- | --- |
-| [**OpenShield**](https://github.com/Blackshield-Company/openshield) | An AI coding harness for the terminal, in Rust. Works with any OpenAI-compatible provider, including local servers like Ollama and llama.cpp. Persistent SQLite memory and an autonomous agent mode. |
-| [**VoidEngine**](https://github.com/Blackshield-Company/voidengine) | A lightweight game engine with hot reload, in Odin and SDL2. ECS, 2D physics, audio, tilemaps, particles, OpenGL 3.3 and Vulkan. |
-| [**Open Synth**](https://github.com/synthalorian/open-synth) | An open-source synthesizer built on JUCE 8 and C++20. Standalone, VST3 and CLAP. Wavetable, FM and physical-modeling oscillators, 16-part multitimbral, 5,600 presets. |
-| [**wireclaw**](https://github.com/Blackshield-Company/wireclaw) | A local HTTP/HTTPS proxy that records API traffic into SQLite, with a web dashboard, a TUI, and export to OpenAPI, HAR, curl and Postman. |
-| [**Open Bible**](https://github.com/synthalorian/Open-Bible) | An offline Bible study app for Android and iOS, in Flutter. 20+ translations, Strong's Concordance, reading plans. |
-| [**Open Psalm**](https://github.com/synthalorian/open-psalm) | A Bible reader for your terminal, in C++20 and FTXUI. 10 translations, full-text search, cross-references, 11 color themes. |
+**[OpenVoid](https://github.com/Blackshield-Company/OpenVoid)** is an AI coding agent in a single Odin program, with no Node or Python at run time. Point it at a model on your own machine or any OpenAI-compatible service, and approve what matters. Linux.
 
-There is a lot more than these six. The whole list, grouped, lives in the [portfolio](https://synthalorian.pages.dev).
+**[OpenShield](https://github.com/Blackshield-Company/openshield)** is an AI coding harness for the terminal, in Rust. It remembers your sessions in SQLite, works with any OpenAI-compatible provider, and plans, runs and checks its own work once you approve the plan.
 
-## Find me
+**[VoidEngine](https://github.com/Blackshield-Company/voidengine)** is a lightweight game engine in Odin and SDL2. You get hot reload, ECS, 2D physics, audio, tilemaps, and a 3D sprite renderer on OpenGL 3.3 and Vulkan.
 
-[Portfolio](https://synthalorian.pages.dev) · [X @thesynthalorian](https://x.com/thesynthalorian) · [Nexus Mods](https://www.nexusmods.com/profile/synthalorian) · [synth@synthalorian.com](mailto:synth@synthalorian.com)
+<p align="center"><img src="assets/wave.gif" alt="" width="70%"></p>
 
-<sub>Issues and pull requests are welcome on any repo.</sub>
+## The rest of the set
+
+| | |
+| :-- | :-- |
+| **Sunday morning** | [Open Bible](https://github.com/synthalorian/Open-Bible), an offline study app with 20+ translations · [Open Psalm](https://github.com/synthalorian/open-psalm), a Bible reader for the terminal · [Open Praise](https://github.com/synthalorian/Open-Praise), chord sheets that stay in sync across the band |
+| **Off the grid** | [Reticulum Wave](https://github.com/synthalorian/reticulum-wave), encrypted mesh messaging · [Reticulum Hub](https://github.com/synthalorian/reticulum-hub), a dashboard for your mesh · [Reticulum Beacon](https://github.com/synthalorian/reticulum-beacon), your own transport node |
+| **Sound and data** | [tapeloop](https://github.com/synthalorian/tapeloop), a lo-fi sampler in the browser · [nightdrive](https://github.com/synthalorian/nightdrive), a streaming server for your own music · [cassettedb](https://github.com/synthalorian/cassettedb), a JSON database in one file |
+| **Neon** | [git-cityscape](https://github.com/synthalorian/git-cityscape), your Git history as a 3D synthwave city · [Omarchy synthwave themes](https://github.com/synthalorian/omarchy-synthwave-themes), three of them |
+| **Bad ideas, finished** | [JUMP](https://github.com/synthalorian/esolang), a language that moves like a chess knight · [Gaslighting Compiler](https://github.com/synthalorian/gaslighting-compiler), which compiles nothing and judges you for it |
+
+The games, forensics tools, desktop themes and Skyrim mods live with my studio, **[Blackshield Company](https://github.com/Blackshield-Company)**.
+
+## Work with me
+
+I'm open to collaborators, contract work and full-time roles in game tech, audio software, AI developer tools and security. Write to [synth@synthalorian.com](mailto:synth@synthalorian.com), or open an issue on any repo. Pull requests are welcome.
