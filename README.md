@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://synthalorian.com"><img src="assets/banner.gif" alt="Pixel art: synth, in a futuristic Templar helm, black gloss armor with a neon palm on the chest and a long cape, plays a keytar in front of a neon sunset. The sea behind is made of sound waves. This is the wave." width="100%"></a>
+  <a href="https://synthalorian.com"><img src="assets/banner.gif" alt="Pixel art: synth, in a futuristic Templar helm, black gloss armor with a neon palm on the chest and a long cape, holds up a laser blaster in front of a neon sunset and fires it into the sky. The sea behind is made of sound waves. This is the wave." width="100%"></a>
 </p>
 
 <p align="center">
