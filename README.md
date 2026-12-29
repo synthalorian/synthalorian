@@ -45,4 +45,6 @@ The games, forensics tools and desktop themes live with my studio, **[Blackshiel
 
 ## Work with me
 
+<img src="assets/synth-wave.webp" alt="Pixel art: synth waving hello, cape blowing back." width="196" align="right">
+
 I'm open to collaborators, contract work and full-time roles in game tech, audio software, AI developer tools and security. Write to [synth@synthalorian.com](mailto:synth@synthalorian.com), or open an issue on any repo. Pull requests are welcome.
