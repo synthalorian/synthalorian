@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://synthalorian.com"><img src="assets/synth.gif" alt="Pixel art: synth from the chest up, in a dark rounded helmet with a short antenna, a scarf and black armor with a neon palm tree on the chest. A light runs along the pink visor." width="360"></a>
+  <a href="https://synthalorian.com"><img src="assets/synth-mini.gif" alt="Pixel art: synth, small and full length, in a dark rounded helmet with a glowing pink visor, black armor with a neon palm tree on the chest and a violet cape, firing a laser blaster." width="528"></a>
 </p>
 
 <h1 align="center">synthalorian</h1>
