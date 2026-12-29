@@ -1,6 +1,10 @@
 <p align="center">
-  <a href="https://synthalorian.com"><img src="assets/banner.gif" alt="Pixel art: synth, in a futuristic Templar helm, black gloss armor with a neon palm on the chest and a long cape, holds up a laser blaster in front of a neon sunset and fires it into the sky. The sea behind is made of sound waves. This is the wave." width="100%"></a>
+  <a href="https://synthalorian.com"><img src="assets/synth.gif" alt="Pixel art: synth from the chest up, in a dark rounded helmet with a short antenna, a scarf and black armor with a neon palm tree on the chest. A light runs along the pink visor." width="360"></a>
 </p>
+
+<h1 align="center">synthalorian</h1>
+
+<p align="center">This is the wave.</p>
 
 <p align="center">
   <a href="https://synthalorian.com"><b>synthalorian.com</b></a> &nbsp;·&nbsp;
@@ -15,7 +19,7 @@ I'm **synth**, a software engineer in Florida. I build synthesizers, game engine
 
 Almost everything here is open source. Take it apart.
 
-## <img src="assets/helm.gif" alt="" width="40" height="40" align="absmiddle"> Headliners
+## <img src="assets/synth-helmet.gif" alt="" width="40" height="40" align="absmiddle"> Headliners
 
 **[Open Synth](https://github.com/synthalorian/open-synth)** is a free software synthesizer in C++20. It runs standalone or as a VST3, CLAP or AU plugin, with wavetable, FM and physical modeling, 16 parts at once and a four-slot effects chain. Plug in and play, no menu diving.
 
